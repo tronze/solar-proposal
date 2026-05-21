@@ -1,0 +1,42 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Runtime logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build and cache output
+dist/
+build/
+.cache/
+.parcel-cache/
+.vite/
+.turbo/
+coverage/
+
+# Local server and tool state
+*.pid
+*.seed
+*.local
+
+# Generated previews and screenshots
+solar-ranking-preview.png
+*preview.png
+*screenshot*.png
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo

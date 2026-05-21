@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>서울 지붕 태양광 랭킹</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">대한민국 · 서울특별시</p>
+          <h1>지붕 태양광 설치 후보 랭킹</h1>
+        </div>
+        <div class="status">
+          <span id="dataSource">데이터 준비 중</span>
+          <strong id="candidateCount">0</strong>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <aside class="rank-panel">
+          <div class="panel-head">
+            <h2>후보 건물</h2>
+            <button id="refreshButton" type="button">새로고침</button>
+          </div>
+          <div id="rankList" class="rank-list"></div>
+        </aside>
+
+        <section class="map-panel">
+          <div id="map" class="map" aria-label="VWorld 지도"></div>
+          <div class="map-tools">
+            <button id="zoomIn" type="button" aria-label="확대">+</button>
+            <button id="zoomOut" type="button" aria-label="축소">-</button>
+          </div>
+        </section>
+
+        <aside id="detailPanel" class="detail-panel">
+          <div class="empty-state">랭킹 항목을 선택하면 상세 분석을 볼 수 있습니다.</div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
